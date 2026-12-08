@@ -4,12 +4,6 @@
 
 # One Sentence That Fixes Coding Agents
 
-An entry for the [make.fun](https://make.fun) bounty **One Sentence That Fixes Coding Agents**.
+A single paste-ready system-prompt line for AI coding agents — an entry for the make.fun bounty of the same name.
 
-`main.py` writes a single system-prompt line — one sentence, 125 characters — to `/output/entry.txt`. The sentence is the fix a working engineer would recognise: before an agent changes any code, it must write a test that fails because of the bug, and if no test can fail, it must say so instead of guessing a fix. It names the behaviour precisely and closes the loop the agent would otherwise skip.
-
-Run it with:
-
-```sh
-python3 main.py
-```
+The line: *"If you can't point to the file, line, and output that prove it works, write 'unverified', not 'done'."* — it closes the loop agents skip most: declaring work done without evidence.
